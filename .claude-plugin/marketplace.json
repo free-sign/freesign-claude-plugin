@@ -1,0 +1,16 @@
+{
+  "name": "freesign",
+  "description": "FreeSign plugin for Claude: sign and verify PDFs without uploading them.",
+  "owner": {
+    "name": "FreeSign",
+    "email": "support@coderai.dev"
+  },
+  "plugins": [
+    {
+      "name": "freesign",
+      "source": "./",
+      "description": "Sign PDFs with a free advanced electronic signature without uploading them, and verify FreeSign receipts, timestamps and audit chains.",
+      "category": "productivity"
+    }
+  ]
+}

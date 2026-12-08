@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "freesign": {
+      "type": "http",
+      "url": "https://free-sign.com/mcp"
+    }
+  }
+}

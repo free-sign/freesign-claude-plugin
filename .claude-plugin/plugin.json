@@ -1,0 +1,29 @@
+{
+  "name": "freesign",
+  "displayName": "FreeSign",
+  "version": "1.0.0",
+  "description": "Sign PDFs with a free advanced electronic signature without uploading them, and verify FreeSign receipts, timestamps and audit chains.",
+  "author": {
+    "name": "FreeSign",
+    "email": "support@coderai.dev",
+    "url": "https://free-sign.com/"
+  },
+  "homepage": "https://free-sign.com/",
+  "repository": "https://github.com/free-sign/freesign-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "e-signature",
+    "pdf",
+    "pades",
+    "eidas",
+    "opentimestamps",
+    "verification",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://free-sign.com/llms.txt",
+  "supportUrl": "https://free-sign.com/support",
+  "privacyPolicyUrl": "https://free-sign.com/privacy",
+  "termsOfServiceUrl": "https://free-sign.com/imprint#terms",
+  "mcpServers": "./.mcp.json"
+}
